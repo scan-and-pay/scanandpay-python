@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "scanandpay"
 version = "0.0.1"
-description = "Official Scan & Pay Python SDK — accept PayTo PayID payments with QR code-based instant verification at checkout. Coming soon."
+description = "Official Scan & Pay Python SDK for PayTo PayID checkout integrations. Coming soon."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.9"
